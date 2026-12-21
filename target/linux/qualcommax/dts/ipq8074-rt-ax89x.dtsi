@@ -390,7 +390,6 @@
 
 	nand@0 {
 		reg = <0>;
-		nand-ecc-strength = <4>;
 		nand-ecc-step-size = <512>;
 		nand-bus-width = <8>;
 
@@ -579,7 +578,7 @@
 				reg = <0>;
 				label = "cpu";
 				ethernet = <&port_switch>;
-				dsa-tag-protocol = "qca-8021q";
+				dsa-tag-protocol = "qca-8021ad";
 				phy-mode = "rgmii-rxid";
 				phy-handle = <&qca8035>;
 			};
